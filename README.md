@@ -159,63 +159,21 @@ Developed Drivers for
 
 ---
 
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=selvakumarc2006&show_icons=true&theme=tokyonight"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selvakumarc2006&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=selvakumarc2006&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophy
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=selvakumarc2006&theme=onedark&margin-w=10"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=selvakumarc2006&theme=tokyo-night"/>
-
-</p>
-
----
 
 # 📚 Currently Learning
 
 - FreeRTOS
 - STM32
 - Embedded Linux
-- Linux Device Drivers
 - CAN Bus
-- Bootloaders
+
 
 ---
 
 # 📜 Certifications
 
 🏅 AWS Cloud Practitioner
-
+🏅 Bare Metal Programming 
 ---
 
 # 🤝 Connect With Me
