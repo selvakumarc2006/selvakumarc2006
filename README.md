@@ -22,7 +22,6 @@ Passionate about building reliable embedded systems, writing efficient firmware,
 - ESP32
 - STM32
 - RTOS
-- Embedded Linux
 
 🌱 Currently Learning
 - FreeRTOS
@@ -42,7 +41,7 @@ To become an Embedded Firmware Engineer developing efficient, scalable, and real
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python"/>
+<img src="https://skillicons.dev/icons?i=c,python"/>
 </p>
 
 ### Embedded Platforms
@@ -63,7 +62,7 @@ To become an Embedded Firmware Engineer developing efficient, scalable, and real
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux"/>
+<img src="https://skillicons.dev/icons?i=github,vscode,proteus"/>
 </p>
 
 ### Cloud
